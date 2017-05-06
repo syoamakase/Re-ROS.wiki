@@ -1,6 +1,6 @@
 Welcome to the Re-ROS wiki!
 
-ROS techniques
+We discribe ROS techniques.
 
 ## import *** in python
 
